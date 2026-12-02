@@ -38,23 +38,24 @@
        <pubDate> 2025-12-12T19:15:00Z</pubDate>
      </item>
 
-    <item>
-       <title>Known Issue Notice - SAP Attachments</title>
-       <link>https://intranet.ent.dfo-mpo.ca/cfo-dpf/en/node/1813</link>
-       <description><![CDATA[Please be advised that there is a known issue affecting attachments in SAP. Users may experience difficulties viewing, uploading, or accessing attachments in certain SAP transactions. As this issue is already known and being actively investigated, please do not submit Solution Manager tickets related to attachment functionality at this time.]]></description>
+<item>
+       <title>Training and Troubleshooting Services</title>
+       <link>https://intranet.ent.dfo-mpo.ca/cfo-dpf/en/node/1433</link>
+       <description><![CDATA[Need help troubleshooting a transaction or have a question? Submit a ticket in Solution Manager under the Training Support service category and a Training Officer will answer your ticket as soon as possible!]]></description>
        <pubDate> 2025-12-12T19:15:00Z</pubDate>
        
 
-     </item> 
+     </item>    
 
-      <item>
-       <title>Avis de problème connu - Pièces jointes dans SAP</title>
-       <link>https://intranet.ent.dfo-mpo.ca/cfo-dpf/fr/node/1813</link>
-       <description><![CDATA[Veuillez noter qu'un problème connu affecte les pièces jointes dans SAP. Les utilisateurs pourraient éprouver des difficultés à visualiser, téléverser ou accéder aux pièces jointes dans certaines transactions SAP. Comme ce problème est déjà connu et fait l’objet d’une enquête active, veuillez ne pas soumettre de billets de Solution Manager liés à la fonctionnalité de pièces jointes pour le moment.]]></description>
+   
+   <item>
+       <title>Services de formation et de dépannage</title>
+       <link>https://intranet.ent.dfo-mpo.ca/cfo-dpf/fr/node/1433</link>
+       <description><![CDATA[Besoin d'aide pour résoudre un problème lors d'une transaction ou une question ? Soumettez un billet dans Solution Manager, dans la catégorie « Soutien à la formation », et une agente de formation vous répondra dans les plus brefs délais !]]></description>
        <pubDate> 2025-12-12T19:15:00Z</pubDate>
        
 
-     </item> 
+     </item>   
     
 
     
